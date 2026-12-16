@@ -2,6 +2,18 @@
 
 set -e
 
+# Install mise (on first run):
+if [[ ! -x $(which mise) ]]; then
+  echo "Installing mise-en-place"
+  curl https://mise.run | sh
+
+  # Symlink mise.toml:
+  ln -s ~/.dotfiles/mise.toml ~/.config/mise/mise.toml
+
+  # Install all tools in mise.config.toml:
+  mise bootstrap
+fi
+
 # Install Ansible (on first run):
 if [[ ! -x $(which ansible) ]]; then
   echo "Installing Ansible"

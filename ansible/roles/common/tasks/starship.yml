@@ -1,6 +1,0 @@
-- name: Install latest starship
-  tags: [ starship ]
-  shell: mise use --global starship
-  register: output
-  changed_when:
-  - '"installed" in output.stderr'

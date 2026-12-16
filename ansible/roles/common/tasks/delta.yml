@@ -1,6 +1,0 @@
-- name: Install delta
-  tags: [ delta ]
-  shell: mise use --global delta
-  register: output
-  changed_when:
-  - '"installed" in output.stderr'

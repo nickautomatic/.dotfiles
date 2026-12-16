@@ -1,6 +1,0 @@
-- name: Install eza
-  tags: [ eza ]
-  shell: mise use --global eza
-  register: output
-  changed_when:
-  - '"installed" in output.stderr'
