@@ -11,3 +11,11 @@
   - .inputrc
   - .tigrc
   - .vimrc
+
+- name: Symlink Helix config file
+  tags: [ helix ]
+  file:
+    src: "~/.dotfiles/helix"
+    dest: "~/.config/helix"
+    state: link
+    force: yes

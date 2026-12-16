@@ -1,6 +1,7 @@
 [tools]
 delta = "latest"
 eza = "latest"
+helix = "latest"
 node = "lts"
 "npm:git-mob" = "latest"
 "npm:ngrok" = "latest"

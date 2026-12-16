@@ -1,0 +1,6 @@
+- name: Uninstall helix
+  tags: [uninstall-helix]
+  become: yes
+  apt:
+    name: helix
+    state: absent
