@@ -1,0 +1,8 @@
+---
+- name: Remove starship
+  tags: [uninstall-starship]
+  become: yes
+  shell: sh -c 'rm "$(command -v 'starship')"'
+  args:
+    removes: /usr/local/bin/starship
+    executable: /bin/bash

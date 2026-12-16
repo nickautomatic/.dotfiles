@@ -1,0 +1,6 @@
+- name: Uninstall delta
+  tags: [uninstall-delta]
+  become: yes
+  apt:
+    name: git-delta
+    state: absent
