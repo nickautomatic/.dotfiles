@@ -13,13 +13,6 @@
     line: 'eval "$(atuin init bash)"'
     state: absent
 
-- name: Disable up arrow for Atuin
-  tags: [ atuin ]
-  lineinfile:
-    path: "{{ home }}/.bashrc"
-    line: 'eval "$(atuin init bash --disable-up-arrow)"'
-    state: present
-
 - name: Update Atuin
   tags: [ atuin ]
   shell: "{{ home }}/.atuin/bin/atuin-update"
