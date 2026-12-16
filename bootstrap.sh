@@ -7,6 +7,9 @@ if [[ ! -x $(which mise) ]]; then
   echo "Installing mise-en-place"
   curl https://mise.run | sh
 
+  # Make sure there's a global config file:
+  touch ~/.config/mise/config.toml
+
   # Symlink mise.toml:
   ln -s ~/.dotfiles/mise.toml ~/.config/mise/mise.toml
 
