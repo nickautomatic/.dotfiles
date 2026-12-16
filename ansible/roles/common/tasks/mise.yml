@@ -1,17 +1,3 @@
-- name: Install mise-en-place
-  tags: [ mise ]
-  shell: curl https://mise.run | sh
-  args:
-    creates: ~/.local/bin/mise
-    executable: /bin/bash
-
-- name: Install Usage
-  tags: [ mise ]
-  shell: ~/.local/bin/mise use --global usage
-  register: usage
-  changed_when:
-    - '"installed" in usage.stderr'
-
 - name: Create completion script for mise
   tags: [ mise ]
   shell: |
