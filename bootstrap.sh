@@ -17,15 +17,6 @@ if [[ ! -x $(which mise) ]]; then
   mise bootstrap
 fi
 
-# Install Ansible (on first run):
-if [[ ! -x $(which ansible) ]]; then
-  echo "Installing Ansible"
-  sudo apt update
-  sudo apt install --yes software-properties-common
-  sudo apt install --yes python3-apt
-  sudo apt install --yes ansible
-fi
-
 # (Optionally) allow only tagged tasks to be run:
 tags="$1"
 
