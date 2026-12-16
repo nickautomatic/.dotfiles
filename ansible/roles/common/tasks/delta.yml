@@ -1,6 +1,6 @@
 - name: Install delta
   tags: [ delta ]
-  become: yes
-  apt:
-    deb: https://github.com/dandavison/delta/releases/download/{{ delta_version }}/git-delta_{{ delta_version }}_amd64.deb
-    state: present
+  shell: mise use --global delta
+  register: output
+  changed_when:
+  - '"installed" in output.stderr'
