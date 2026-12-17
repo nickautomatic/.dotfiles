@@ -1,6 +1,7 @@
 ---
 - import_tasks: asdf.yml
 - import_tasks: delta.yml
+- import_tasks: fzf.yml
 - import_tasks: helix.yml
 - import_tasks: n.yml
 - import_tasks: starship.yml

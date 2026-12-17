@@ -7,6 +7,9 @@ export EDITOR="/usr/bin/hx"
 
 LS_COLORS="$LS_COLORS:ow=30;42"
 
+# mise-en-place
+[ -f ~/.local/bin/mise ] && eval "$(~/.local/bin/mise activate bash)"
+
 # Git completions / prompt:
 GIT_COMPLETIONS=/usr/share/bash-completion/completions/git
 [ -r $GIT_COMPLETIONS ] && source $GIT_COMPLETIONS
@@ -34,7 +37,7 @@ export EZA_ICON_SPACING=2
 export EZA_CONFIG_DIR="$HOME/.dotfiles/eza"
 
 # fzf
-[ -f ~/.fzf.bash ] && source ~/.fzf.bash
+eval "$(fzf --bash)"
 if [[ -x `which rg` ]]; then
   export FZF_DEFAULT_COMMAND="rg --files --hidden --follow --glob '!{node_modules,.git}'"
 fi
@@ -49,9 +52,6 @@ if [[ -s "$HOME/.local/share/marker/marker.sh" ]]; then
   bind -x '"\emg1":"_marker_get"'
   bind '"'"${MARKER_KEY_GET:-\C-X}"'":"\emg1"'
 fi
-
-# mise-en-place
-[ -f ~/.local/bin/mise ] && eval "$(~/.local/bin/mise activate bash)"
 
 # Rust
 export PATH="$PATH:$HOME/.cargo/bin"
