@@ -1,0 +1,11 @@
+- name: Remove fzf
+  tags: [uninstall-fzf]
+  file:
+    path: ~/.fzf
+    state: absent
+
+- name: Remove .fzf.bash
+  tags: [uninstall-fzf]
+  file:
+    path: ~/.fzf.bash
+    state: absent
