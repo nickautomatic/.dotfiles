@@ -1,4 +1,5 @@
 [tools]
+"aqua:hickford/git-credential-oauth" = "latest"
 delta = "latest"
 eza = "latest"
 fzf = "latest"
