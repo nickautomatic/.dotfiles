@@ -19,12 +19,16 @@ MISE_NODE_COREPACK = "true"
 idiomatic_version_file_enable_tools = ["node", "ruby"]
 minimum_release_age = "7d"
 
+[bootstrap.apt.sources]
+git-core = { ppa = "git-core/ppa" }
+
 [bootstrap.packages]
 "apt:ansible" = "latest"
 "apt:bash-completion" = "latest"
 "apt:bat" = "latest"
 "apt:build-essential" = "latest"
 "apt:fd-find" = "latest"
+"apt:git" = "latest"
 "apt:htop" = "latest"
 "apt:httpie" = "latest"
 "apt:jq" = "latest"
