@@ -12,10 +12,10 @@ if [[ ! -x $(which mise) ]]; then
 
   # Symlink mise.toml:
   ln -s ~/.dotfiles/mise.toml ~/.config/mise/mise.toml
-
-  # Install all tools in mise.config.toml:
-  mise bootstrap
 fi
+
+# Install all tools in mise.config.toml:
+mise bootstrap
 
 # (Optionally) allow only tagged tasks to be run:
 tags="$1"
