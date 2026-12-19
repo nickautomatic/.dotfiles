@@ -8,14 +8,15 @@ if [[ ! -x $(which mise) ]]; then
   curl https://mise.run | sh
 
   # Make sure there's a global config file:
+  mkdir -p ~/.config/mise
   touch ~/.config/mise/config.toml
 
   # Symlink mise.toml:
-  ln -s ~/.dotfiles/mise.toml ~/.config/mise/mise.toml
+  ln -sf ~/.dotfiles/mise.toml ~/.config/mise/mise.toml
 fi
 
 # Install all tools in mise.config.toml:
-mise bootstrap
+~/.local/bin/mise bootstrap
 
 # (Optionally) allow only tagged tasks to be run:
 tags="$1"

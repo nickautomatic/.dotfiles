@@ -12,7 +12,7 @@
     - role: uninstall
       tags: [ uninstall ]
   vars:
-    home: "{{ ansible_env['HOME'] }}"
+    home: "{{ lookup('ansible.builtin.env', 'HOME') }}"
     php_version: 7.4
     ruby_version: 3.2.5
     rust_version: 1.68.0

@@ -15,7 +15,7 @@
 
 - name: Update Atuin
   tags: [ atuin ]
-  shell: "{{ home }}/.atuin/bin/atuin-update"
+  shell: "{{ home }}/.atuin/bin/atuin update"
   register: atuin_update
   changed_when:
     - '"Already up to date" not in atuin_update.stderr'
