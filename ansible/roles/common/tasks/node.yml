@@ -1,8 +1,0 @@
----
-- name: Update npm to the latest version
-  tags: [ node, npm ]
-  npm:
-    name: npm
-    state: latest
-    global: yes
-    executable: npm
