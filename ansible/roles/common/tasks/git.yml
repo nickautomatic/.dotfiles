@@ -1,12 +1,3 @@
-- name: Install latest stable version of git
-  tags: [ git ]
-  become: yes
-  apt:
-    state: latest
-    update_cache: yes
-    cache_valid_time: 3600
-    pkg: git
-
 - name: Use dotfiles .gitconfig
   tags: [ git ]
   git_config:
