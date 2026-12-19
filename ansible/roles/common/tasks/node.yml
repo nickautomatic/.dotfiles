@@ -1,8 +1,4 @@
 ---
-- name: Install latest pnpm
-  tags: [ node, corepack, pnpm ]
-  command: corepack prepare pnpm@latest --activate
-
 - name: Update npm to the latest version
   tags: [ node, npm ]
   npm:
