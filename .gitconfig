@@ -62,6 +62,9 @@
   editor = hx
   excludesfile = ~/.dotfiles/.gitignore_global
   pager = "if [ $COLUMNS -gt 130 ]; then P='delta --side-by-side'; else P='delta'; fi; $P"
+[credential]
+	helper = cache --timeout 21600	# six hours
+	helper = oauth
 [delta]
   line-numbers-minus-style = tomato
   line-numbers-plus-style = green
